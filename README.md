@@ -60,5 +60,5 @@ Users can:
 
 For privacy questions, contact:
 
-support@noorstudy.com
+cashforphone48@gmail.com
 
