@@ -1,64 +1,111 @@
 # Privacy Policy
 
-Effective date: May 31, 2026
+Effective date: June 24, 2026
 
-Football IQ Challenge is a mobile football quiz game published by Noorstudy.
+This Privacy Policy applies to mobile applications published by Simo B., including but not limited to Football IQ Challenge, GradePilot, and other applications published under this developer account.
 
 ## Information We Collect
 
-The app does not require a named account for the current launch build. Gameplay progress such as XP, levels, hearts, achievements, settings, recently seen questions, reported question IDs, daily rewards, and local stats are stored on the device.
+Most of our applications do not require users to create an account.
 
-The app uses Google AdMob to show ads. AdMob may collect device identifiers, advertising identifiers, approximate location, app interactions, diagnostics, and other data needed to provide, measure, and improve ads. Google processes this data under its own policies.
+Depending on the application, data stored locally on the device may include:
+
+* App settings and preferences
+* User progress and achievements
+* Academic information such as semesters, courses, grades, assignments, and GPA calculations
+* Gameplay progress, statistics, rewards, and completed challenges
+* Recently viewed content and app activity required for functionality
+
+This information is typically stored locally on the user's device.
+
+## Advertising
+
+Some applications use Google AdMob to display advertisements.
+
+AdMob may collect and process information such as:
+
+* Device identifiers
+* Advertising identifiers
+* Approximate location
+* App interactions
+* Diagnostics and performance information
+* Information necessary to provide, measure, and improve advertising services
+
+Google processes this information according to its own privacy policies.
 
 ## How We Use Information
 
-We use local gameplay data to:
+Information stored by our applications may be used to:
 
-- save player progress
-- calculate XP, ranks, achievements, and daily rewards
-- reduce repeated questions
-- remember settings such as sound, haptics, timer, and answer mode
-- store question reports for future review
-
-AdMob data is used to:
-
-- display banner ads
-- display rewarded ads when the player chooses to watch one
-- display limited interstitial ads after completed games
-- prevent fraud and measure ad performance
+* Save user progress
+* Provide application features and calculations
+* Personalize user experience
+* Store settings and preferences
+* Improve application performance and stability
+* Display advertisements
+* Prevent fraud and abuse
+* Respond to support requests
 
 ## Third-Party Services
 
-The app uses Google AdMob. Google may collect and process data according to Google’s privacy and advertising policies.
+Our applications may use third-party services including:
 
-Google Privacy Policy: https://policies.google.com/privacy
+* Google AdMob
+* Google Play Services
 
-Google AdMob: https://admob.google.com/
+Google Privacy Policy:
+https://policies.google.com/privacy
 
-## Children
+Google AdMob:
+https://admob.google.com/
 
-Football IQ Challenge is intended for a general football audience and is not directed specifically at children under 13. If you publish the app for children or mixed audiences, Google Play Families and ads requirements must be reviewed before launch.
+Additional third-party services may be added in future updates. This Privacy Policy will be updated when necessary.
 
 ## Data Sharing
 
-We do not sell personal information. AdMob may process ad-related data as described by Google. Future Firebase features may add cloud sync, authentication, crash reporting, analytics, and leaderboards; this policy must be updated before those features are enabled.
+We do not sell personal information.
+
+Third-party providers such as Google AdMob may process information as described in their own privacy policies.
 
 ## Data Retention
 
-Local gameplay data remains on the device until the user clears app data or uninstalls the app. AdMob data retention is managed by Google.
+Locally stored application data remains on the device until:
+
+* The user clears application data
+* The user uninstalls the application
+* The user manually removes stored information within the application
+
+Data processed by third-party services is retained according to their own policies.
 
 ## User Choices
 
-Users can:
+Users may:
 
-- disable sound and haptics in Settings
-- choose whether to watch rewarded ads
-- clear local app data through Android system settings
-- reset progress by uninstalling and reinstalling the app
+* Modify application settings
+* Clear local application data through device settings
+* Uninstall the application at any time
+* Choose whether to interact with optional rewarded advertisements where available
+
+## Children's Privacy
+
+Our applications are intended for a general audience unless otherwise stated.
+
+We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information, please contact us so appropriate action can be taken.
+
+## Security
+
+We take reasonable measures to protect information processed by our applications. However, no method of electronic storage or transmission is completely secure.
+
+## Changes to This Privacy Policy
+
+We may update this Privacy Policy periodically.
+
+Changes will be posted on this page together with an updated effective date.
 
 ## Contact
 
-For privacy questions, contact:
+For privacy-related questions, please contact:
 
-cashforphone48@gmail.com
+Email: [cashforphone48@gmail.com](mailto:cashforphone48@gmail.com)
 
+Developer: Simo B.
